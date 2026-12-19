@@ -1,7 +1,5 @@
 # NetVerus
 
-## Context
-
 [NetVerus](https://acgao.com/tag/netverus/) is a network scanner and diagnostic toolkit for iPhone, iPad, and Mac. ACGAO is developing it for technicians who install, troubleshoot, and maintain networks across multiple sites.
 
 This repository is the **public issue tracker** for NetVerus. ACGAO maintains the app’s source code separately.
